@@ -1,2 +1,2 @@
 ## Test Plans
-- [[Secrets Encryption]](secrets-encryption-test-plan)
+- [Secrets Encryption](secrets-encryption-test-plan)
