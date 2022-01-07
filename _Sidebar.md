@@ -1,2 +1,2 @@
-Test Plans
+## Test Plans
 - [[Secrets Encryption]]
